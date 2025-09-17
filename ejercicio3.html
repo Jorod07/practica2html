@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Comparte tus viajes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fdfdfd;
+            margin: 20px;
+        }
+
+        header,
+        footer {
+            background-color: #4682b4;
+            color: white;
+            padding: 10px;
+        }
+
+        nav {
+            margin: 10px 0;
+        }
+
+        nav a {
+            margin-right: 10px;
+            text-decoration: none;
+            color: #4682b4;
+        }
+
+        section {
+            margin-top: 20px;
+        }
+
+        figure {
+            margin: 10px;
+            display: inline-block;
+            text-align: center;
+        }
+
+        figure img {
+            width: 200px;
+            height: auto;
+        }
+
+        .comentario {
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Comparte tus viajes</h1>
+    </header>
+    <ul>
+        <li><a href="#descripcion">Descripción</a></li>
+        <li><a href="#fotos">Fotos relacionadas</a></li>
+        <li><a href="#comentarios">Comentarios</a></li>
+    </ul>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Título de la entrada -->
+        <h2>Nueva York - Central Park</h2>
+
+        <!-- Descripción -->
+        <section id="descripcion">
+            <h3>Descripción</h3>
+            <p><strong>Foto de Randy Connolly</strong></p>
+            <p>
+                Esta foto del Estanque del Conservatorio en
+                <a href="https://es.wikipedia.org/wiki/Central_Park" target="_blank">Central Park</a>
+                en
+                <a href="https://es.wikipedia.org/wiki/Nueva_York" target="_blank">Ciudad de Nueva York</a>
+                fue tomada en Octubre 22, 2021 con una cámara Canon EOS 30D.
+            </p>
+            <img src="central-park.jpg" alt="Central Park" width="400">
+            <p><em>Estanque del Conservatorio en Central Park</em></p>
+        </section>
+
+
+        <!-- Compartir -->
+        <section>
+            <h3>Compartir</h3>
+            <p>Compartir:
+                <a href="https://www.rss.com" target="_blank">
+                    <img src="rss_16.png" alt="RSS" width="24" height="24">
+                </a>
+                <a href="https://twitter.com" target="_blank">
+                    <img src="twitter_16.png" alt="Twitter" width="24" height="24">
+                </a>
+                <a href="https://facebook.com" target="_blank">
+                    <img src="facebook_16.png" alt="Facebook" width="24" height="24">
+                </a>
+                <a href="https://flickr.com" target="_blank">
+                    <img src="flickr_16.png" alt="Flickr" width="24" height="24">
+                </a>
+            </p>
+
+        </section>
+
+        <!-- Fotos relacionadas -->
+        <section id="fotos">
+            <h3>Fotos relacionadas</h3>
+            <figure>
+                <img src="related-square1.jpg">
+            </figure>
+            <figure>
+                <img src="related-square2.jpg">
+            </figure>
+            <figure>
+                <img src="related-square3.jpg">
+            </figure>
+        </section>
+
+        <!-- Comentarios -->
+        <section id="comentarios">
+            <h3>Reseñas</h3>
+            <div class="comentario">
+                <p><strong>Por Ricardo</strong> - 15 Septiembre, 2021</p>
+                <p>Tranquilo con el HDR amigo</p>
+            </div>
+            <div class="comentario">
+                <p><strong>Por Susana</strong> - 1 Octubre, 2021</p>
+                <p>Amo Central Park</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Navegación inferior -->
+    <nav>
+        <a href="#">Inicio</a> |
+        <a href="#">Navegación</a> |
+        <a href="#">Buscar</a>
+    </nav>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2025 Comparte Tus Viajes</p>
+        <p>Unidad de aprendizaje: Tecnologías para el Desarrollo de Aplicaciones Web</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> <!--Para observar acentos-->
+    <title>Mi Portafolio</title> <!--Nombre de la pestaña-->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff; /* azul claro */
+            margin: 20px;
+        }
+        header {
+            background-color: #4682b4; /* azul más fuerte */
+            color: white;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            margin-right: 10px;
+            text-decoration: none;
+        }
+        section {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+        }
+        footer {
+            margin-top: 20px;
+            background-color: #4682b4;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style> <!--Aquí ponemos los estilos-->
+</head>
+<body>
+
+    <!-- Encabezado y navegación -->
+    <header>
+        <h1 id="inicio">Mi Portafolio</h1>
+        <nav> <!--menú-->
+            <a href="#inicio">Inicio</a>  <!--enlaces a la misma pag-->
+            <a href="#galeria">Galería</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Sección de presentación -->
+    <section> <!--agrupacion de contenido-->
+        <h2>Sobre mí</h2>
+        <p>Hola, soy Josue Rodríguez. Soy estudiante de ingeniería en IA de la UPIIT, IPN.</p>
+        <ul> <!--lista ordenada, con puntos -->
+            <li>Mi pasión son los autos</li>
+            <li>Me interesa la robótica</li>
+            <li>Trato de esforzarme por aprender</li>
+        </ul>
+        <img src="perfil.jpg" alt="Mi foto de perfil" width="150" height="150">
+    </section>
+
+    <!-- Galería multimedia -->
+    <section id="galeria">
+        <h2>Galería</h2>
+
+        <figure>
+            <img src="img1.jpg" alt="Imagen 1" width="200">
+            <figcaption>Imagen 1</figcaption>
+        </figure>
+        <figure>
+            <img src="img2.jpg" alt="Imagen 2" width="200">
+            <figcaption>Imagen 2</figcaption>
+        </figure>
+        <figure>
+            <img src="img3.jpg" alt="Imagen 3" width="200">
+            <figcaption>Imagen 3</figcaption>
+        </figure>
+
+        <h3>Video</h3>
+        <iframe width="500" height="300" src="https://www.youtube.com/embed/JCt2T4Tzlms"></iframe>
+
+        <h3>Audio</h3>
+        <audio controls> <!--reproductor audio página-->
+            <source src="goku.mp3" type="audio/mpeg">
+        </audio>
+    </section>
+
+    <!-- Formulario de contacto -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form> <!--formulario -->
+            <label for="nombre">Nombre:</label> <!--label es etiqueta-->
+            <input type="text" id="nombre" name="nombre"><br><br> <!--campo de texto-->
+
+            <label for="email">Correo:</label>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje"></textarea><br><br>
+
+            <input type="submit" value="Enviar"> <!--botones enviar y borrar-->
+            <input type="reset" value="Borrar">
+        </form>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Autor: [Josue Rodríguez] - Correo: [maquinadestructora05@gmail.com]</p>
+        <p>&copy; 2025</p>
+    </footer>
+
+</body>
+</html>
